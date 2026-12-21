@@ -1,9 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../app/page.tsx"],"sourcesContent":["\nexport default function Home() {\n  return (\n    <main>\n      <h1>ERP Admin Portal</h1>\n      <p>Welcome to your ERP application.</p>\n    </main>\n  );\n}\n"],"names":["Home"],"mappings":"iCACe,SAASA,EACtB,MACE,CAAA,EAAA,EAAA,IAAA,EAAC,OAAA,WACC,CAAA,EAAA,EAAA,GAAA,EAAC,KAAA,UAAG,qBACJ,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,UAAE,uCAGT"}},
-    {"offset": {"line": 0, "column": 231}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
-    {"offset": {"line": 0, "column": 238}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
-    {"offset": {"line": 0, "column": 266}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
-}
