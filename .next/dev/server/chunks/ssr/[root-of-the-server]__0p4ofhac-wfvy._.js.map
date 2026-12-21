@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/mahesh/ERP_Admin_Protal/app/page.tsx"],"sourcesContent":["\nexport default function Home() {\n  return (\n    <main>\n      <h1>ERP Admin Portal</h1>\n      <p>Welcome to your ERP application.</p>\n    </main>\n  );\n}\n"],"names":["Home"],"mappings":";;;;;;AACe,SAASA;IACtB,qBACE,8OAAC;;0BACC,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;0BAAE;;;;;;;;;;;;AAGT"}}]
+}
