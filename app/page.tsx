@@ -1,6 +1,7 @@
 
 
 import Link from "next/link";
+import KpiCards from "@/components/kpis/KpiCards";
 
 const modules = [
   {
@@ -82,7 +83,7 @@ const colorStyles: Record<string, string> = {
 
 export default function AdminDashboard() {
   return (
-    <main className="min-h-screen bg-slate-50">
+    <main className="min-h-screen bg-[#f7f1eb]">
 
       {/* Navigation Bar */}
       <nav className="sticky top-0 z-50 border-b border-slate-200 bg-white">
@@ -161,6 +162,9 @@ export default function AdminDashboard() {
             from one centralized platform.
           </p>
         </div>
+
+        {/* KPI Cards */}
+        <KpiCards />
 
         {/* Module Cards */}
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
